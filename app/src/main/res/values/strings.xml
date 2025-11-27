@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">pr26</string>
+    <string name="погодное">Погодное приложение</string>
+    <string name="город">Город: Москва</string>
+    <string name="_20_c">Температура: 20°C</string>
+    <string name="погодп">Погода: Солнечно</string>
+    <string name="обновить">Обновить погоду</string>
+    <string name="нажмиьте">Нажмите кнопку для загрузки погоды</string>
+</resources>
